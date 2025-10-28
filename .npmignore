@@ -1,0 +1,12 @@
+src/
+tsconfig.json
+*.log
+.DS_Store
+node_modules/
+.env
+coverage/
+.nyc_output/
+index.js
+USAGE_EXAMPLES.md
+*.tgz
+
